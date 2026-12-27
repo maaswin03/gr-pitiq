@@ -82,9 +82,9 @@ NEXT_PUBLIC_SUPABASE_ANON_KEY=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzd
 
 NEXT_PUBLIC_API_URL=http://localhost:8000/api/simulation
 
-GEMINI_API_KEY=AIzaSyB1LCptuJtzRW6bjwWgsGuckLajOfNqS1o
-GROQ_API_KEY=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
-DEEPSEEK_API_KEY=sk-33a5093474924f57a3c16ffeb1a423ba
+GEMINI_API_KEY=your_gemini_api_key
+GROQ_API_KEY=your_groq_api_key
+DEEPSEEK_API_KEY=your_deepseek_api_key
 ```
 
 ### Run Frontend
